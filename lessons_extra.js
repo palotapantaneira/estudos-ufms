@@ -22429,7 +22429,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_21",
   "area": "Legislação",
-  "text": "Qual princípio do art. 37 da Constituição exige atuação sem favorecimento pessoal?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Qual princípio do art. 37 da Constituição exige atuação sem favorecimento pessoal?",
   "options": [
    "Irretroatividade absoluta.",
    "Anterioridade tributária.",
@@ -22443,7 +22443,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_22",
   "area": "Legislação",
-  "text": "Segundo a Constituição, qual é o prazo máximo de validade inicial de concurso público?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Segundo a Constituição, qual é o prazo máximo de validade inicial de concurso público?",
   "options": [
    "Dez anos.",
    "Seis meses improrrogáveis.",
@@ -22457,7 +22457,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_23",
   "area": "Legislação",
-  "text": "Na Lei 8.112, qual situação configura forma de provimento de cargo público?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Na Lei 8.112, qual situação configura forma de provimento de cargo público?",
   "options": [
    "Demissão.",
    "Nomeação.",
@@ -22471,7 +22471,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_24",
   "area": "Legislação",
-  "text": "Nos termos do art. 116 da Lei 8.112, qual conduta constitui dever do servidor?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Nos termos do art. 116 da Lei 8.112, qual conduta constitui dever do servidor?",
   "options": [
    "Utilizar pessoal da repartição em atividade particular.",
    "Opor resistência injustificada a processo.",
@@ -22485,7 +22485,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_25",
   "area": "Legislação",
-  "text": "Segundo a Lei 9.784, qual elemento é essencial quando a Administração prorroga o prazo de decisão após instrução?",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). Segundo a Lei 9.784, qual elemento é essencial quando a Administração prorroga o prazo de decisão após instrução?",
   "options": [
    "Motivação expressa.",
    "Concordância verbal informal do interessado.",
@@ -22499,7 +22499,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_26",
   "area": "Legislação",
-  "text": "Em regra, o recurso administrativo previsto na Lei 9.784 pode tratar de:",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). Em regra, o recurso administrativo previsto na Lei 9.784 pode tratar de:",
   "options": [
    "Legalidade e mérito.",
    "Somente questões penais.",
@@ -22513,7 +22513,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_27",
   "area": "Legislação",
-  "text": "Segundo o Estatuto da UFMS, qual tipo de unidade inclui as faculdades?",
+  "text": "Referência: Resolução nº 93-COUN/UFMS, de 28 de maio de 2021 (Estatuto da UFMS). Segundo o Estatuto da UFMS, qual tipo de unidade inclui as faculdades?",
   "options": [
    "Administração Setorial.",
    "Assembleia Universitária.",
@@ -22527,7 +22527,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_28",
   "area": "Legislação",
-  "text": "Conforme o Regimento Geral, qual órgão aprova o calendário acadêmico da graduação e pós-graduação?",
+  "text": "Referência: Resolução nº 137-COUN/UFMS, de 29 de outubro de 2021 (Regimento Geral da UFMS). Conforme o Regimento Geral, qual órgão aprova o calendário acadêmico da graduação e pós-graduação?",
   "options": [
    "Conselho de Extensão sozinho.",
    "Conselho Diretor.",
@@ -22541,7 +22541,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_29",
   "area": "Legislação",
-  "text": "A Resolução 496-COUN/UFMS, indicada na retificação 168/2026, aprova qual documento?",
+  "text": "Referência: Resolução nº 496-COUN/UFMS, de 1º de abril de 2026 (Código de Conduta Ética dos Servidores da Fundação Universidade Federal de Mato Grosso do Sul). A Resolução 496-COUN/UFMS, indicada na retificação 168/2026, aprova qual documento?",
   "options": [
    "Regulamento da Pós-Graduação Stricto Sensu.",
    "Regulamento de Conduta Estudantil.",
@@ -22555,7 +22555,7 @@ window.UFMS_SIM510_W4=[
  {
   "id": "sim510w4_30",
   "area": "Legislação",
-  "text": "Na administração pública, a autonomia universitária significa:",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Na administração pública, a autonomia universitária significa:",
   "options": [
    "Independência absoluta da legislação federal.",
    "Dispensa de prestação de contas.",
@@ -23271,7 +23271,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_21",
   "area": "Legislação",
-  "text": "Qual princípio constitucional impede favorecimento pessoal na atuação administrativa?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Qual princípio constitucional impede favorecimento pessoal na atuação administrativa?",
   "options": [
    "Impessoalidade.",
    "Autotutela exclusivamente.",
@@ -23285,7 +23285,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_22",
   "area": "Legislação",
-  "text": "Na Constituição, qual o prazo máximo inicial de validade de concurso público?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Na Constituição, qual o prazo máximo inicial de validade de concurso público?",
   "options": [
    "Quatro anos.",
    "Três anos.",
@@ -23299,7 +23299,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_23",
   "area": "Legislação",
-  "text": "Na Lei 8.112, a investidura em cargo público ocorre com:",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Na Lei 8.112, a investidura em cargo público ocorre com:",
   "options": [
    "A posse.",
    "A homologação do concurso.",
@@ -23313,7 +23313,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_24",
   "area": "Legislação",
-  "text": "Segundo a Lei 8.112, qual penalidade é formalmente disciplinar?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Segundo a Lei 8.112, qual penalidade é formalmente disciplinar?",
   "options": [
    "Remoção a pedido.",
    "Suspensão.",
@@ -23327,7 +23327,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_25",
   "area": "Legislação",
-  "text": "A Lei 9.784 estabelece como regra que a competência administrativa é:",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). A Lei 9.784 estabelece como regra que a competência administrativa é:",
   "options": [
    "De livre renúncia pelo agente.",
    "Sempre transferível sem restrições.",
@@ -23341,7 +23341,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_26",
   "area": "Legislação",
-  "text": "Pela Lei 9.784, atos que neguem ou afetem direitos ou interesses devem, nas hipóteses legais, ser:",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). Pela Lei 9.784, atos que neguem ou afetem direitos ou interesses devem, nas hipóteses legais, ser:",
   "options": [
    "Mantidos necessariamente em segredo.",
    "Submetidos a eleição pública.",
@@ -23355,7 +23355,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_27",
   "area": "Legislação",
-  "text": "No Decreto 9.283, qual estrutura pode integrar ecossistema de inovação?",
+  "text": "Referência: Decreto nº 9.283, de 7 de fevereiro de 2018 (Marco Legal de Ciência, Tecnologia e Inovação). No Decreto 9.283, qual estrutura pode integrar ecossistema de inovação?",
   "options": [
    "Cartão-resposta.",
    "Folha de ponto individual.",
@@ -23369,7 +23369,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_28",
   "area": "Legislação",
-  "text": "Qual resolução indicada pelo edital aprova o Estatuto da UFMS?",
+  "text": "Referência: Resolução nº 93-COUN/UFMS, de 28 de maio de 2021 (Estatuto da UFMS). Qual resolução indicada pelo edital aprova o Estatuto da UFMS?",
   "options": [
    "93-COUN/2021.",
    "1.035-COPP/2025.",
@@ -23383,7 +23383,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_29",
   "area": "Legislação",
-  "text": "Qual norma aprova o Regimento Geral da UFMS?",
+  "text": "Referência: Resolução nº 137-COUN/UFMS, de 29 de outubro de 2021 (Regimento Geral da UFMS). Qual norma aprova o Regimento Geral da UFMS?",
   "options": [
    "497-COUN/2026.",
    "137-COUN/2021.",
@@ -23397,7 +23397,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_30",
   "area": "Legislação",
-  "text": "Segundo o Código de Conduta Ética retificado no edital, utilizar informação privilegiada em benefício de terceiro pode caracterizar:",
+  "text": "Referência: Resolução nº 496-COUN/UFMS, de 1º de abril de 2026 (Código de Conduta Ética dos Servidores da Fundação Universidade Federal de Mato Grosso do Sul). Segundo o Código de Conduta Ética retificado no edital, utilizar informação privilegiada em benefício de terceiro pode caracterizar:",
   "options": [
    "Conflito de interesses.",
    "Publicidade impessoal automaticamente.",
@@ -23551,7 +23551,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_41",
   "area": "Específicos 324",
-  "text": "A LDB, art. 43, inclui entre as finalidades da educação superior:",
+  "text": "Referência: Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). A LDB, art. 43, inclui entre as finalidades da educação superior:",
   "options": [
    "Substituir integralmente o ensino básico.",
    "Restringir a pesquisa a interesses comerciais.",
@@ -23565,7 +23565,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_42",
   "area": "Específicos 324",
-  "text": "Segundo o art. 44 da LDB, os cursos de graduação são abertos a candidatos que:",
+  "text": "Referência: Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). Segundo o art. 44 da LDB, os cursos de graduação são abertos a candidatos que:",
   "options": [
    "Tenham concluído ensino médio ou equivalente e sido classificados em processo seletivo.",
    "Tenham apenas concluído ensino fundamental.",
@@ -23579,7 +23579,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_43",
   "area": "Específicos 324",
-  "text": "No contexto da Resolução 430, qual documento organiza objetivos, perfil de egresso e estrutura curricular de um curso?",
+  "text": "Referência: Resolução nº 430-COGRAD/UFMS, de 16 de dezembro de 2021 (Regulamento dos Cursos de Graduação da UFMS). No contexto da Resolução 430, qual documento organiza objetivos, perfil de egresso e estrutura curricular de um curso?",
   "options": [
    "Projeto Pedagógico de Curso.",
    "Manual de identidade visual.",
@@ -23593,7 +23593,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_44",
   "area": "Específicos 324",
-  "text": "Qual providência caracteriza aproveitamento de estudos na graduação?",
+  "text": "Referência: Resolução nº 430-COGRAD/UFMS, de 16 de dezembro de 2021 (Regulamento dos Cursos de Graduação da UFMS). Qual providência caracteriza aproveitamento de estudos na graduação?",
   "options": [
    "Conceder aprovação automática por idade.",
    "Substituir o PPC por declaração pessoal.",
@@ -23607,7 +23607,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_45",
   "area": "Específicos 324",
-  "text": "Na graduação, integralização curricular significa:",
+  "text": "Referência: Resolução nº 430-COGRAD/UFMS, de 16 de dezembro de 2021 (Regulamento dos Cursos de Graduação da UFMS). Na graduação, integralização curricular significa:",
   "options": [
    "Somente comparecimento à primeira aula.",
    "Exclusivamente matrícula inicial.",
@@ -23621,7 +23621,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_46",
   "area": "Específicos 324",
-  "text": "Na matrícula de ingressantes disciplinada pela IN 88, qual prática é adequada diante de documento inconsistente?",
+  "text": "Referência: Instrução Normativa nº 88-PROGRAD/UFMS, de 27 de janeiro de 2025 (Normas e procedimentos para matrícula de ingressantes na graduação). Na matrícula de ingressantes disciplinada pela IN 88, qual prática é adequada diante de documento inconsistente?",
   "options": [
    "Dispensar a regra por preferência pessoal.",
    "Excluir todos os demais documentos válidos.",
@@ -23635,7 +23635,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_47",
   "area": "Específicos 324",
-  "text": "No contexto da pós-graduação stricto sensu da UFMS, qual é a distinção entre coordenador e colegiado?",
+  "text": "Referência: Resolução nº 1.035-COPP/UFMS, de 23 de junho de 2025 (Regulamento dos Cursos de Pós-Graduação Stricto Sensu da UFMS). No contexto da pós-graduação stricto sensu da UFMS, qual é a distinção entre coordenador e colegiado?",
   "options": [
    "O colegiado é somente um arquivo.",
    "Ambos são sempre o mesmo órgão individual.",
@@ -23649,7 +23649,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_48",
   "area": "Específicos 324",
-  "text": "No planejamento acadêmico da pós-graduação, qual a função da qualificação?",
+  "text": "Referência: Resolução nº 1.035-COPP/UFMS, de 23 de junho de 2025 (Regulamento dos Cursos de Pós-Graduação Stricto Sensu da UFMS). No planejamento acadêmico da pós-graduação, qual a função da qualificação?",
   "options": [
    "Registrar bens permanentes.",
    "Avaliar a pesquisa em desenvolvimento conforme regras do programa, distinguindo-se da defesa final.",
@@ -23663,7 +23663,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_49",
   "area": "Específicos 324",
-  "text": "Qual característica deve orientar redação de atos e correspondências oficiais?",
+  "text": "Referência: Manual de Atos Oficiais da UFMS. Qual característica deve orientar redação de atos e correspondências oficiais?",
   "options": [
    "Omissão de identificação do ato.",
    "Ambiguidade intencional.",
@@ -23677,7 +23677,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_50",
   "area": "Específicos 324",
-  "text": "Qual medida respeita o Regulamento de Conduta Estudantil da UFMS ao tratar ocorrência disciplinar?",
+  "text": "Referência: Resolução nº 497-COUN/UFMS, de 1º de abril de 2026 (Regulamento de Conduta Estudantil da UFMS). Qual medida respeita o Regulamento de Conduta Estudantil da UFMS ao tratar ocorrência disciplinar?",
   "options": [
    "Aplicar sanção informal sem oportunidade de defesa.",
    "Publicar dados pessoais de envolvidos indiscriminadamente.",
@@ -23733,7 +23733,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_54",
   "area": "Específicos 324",
-  "text": "Segundo a Lei 13.460, qual meio de apresentação de manifestação é admitido além do eletrônico e da correspondência?",
+  "text": "Referência: Lei nº 13.460, de 26 de junho de 2017 (Participação, proteção e defesa dos direitos do usuário dos serviços públicos). Segundo a Lei 13.460, qual meio de apresentação de manifestação é admitido além do eletrônico e da correspondência?",
   "options": [
    "Exclusivamente por telefone sem registro.",
    "Somente por decisão judicial.",
@@ -23747,7 +23747,7 @@ window.UFMS_SIM324_W6=[
  {
   "id": "sim324w6_55",
   "area": "Específicos 324",
-  "text": "Qual é uma atribuição da ouvidoria segundo a Lei 13.460?",
+  "text": "Referência: Lei nº 13.460, de 26 de junho de 2017 (Participação, proteção e defesa dos direitos do usuário dos serviços públicos). Qual é uma atribuição da ouvidoria segundo a Lei 13.460?",
   "options": [
    "Eliminar o direito de manifestação.",
    "Anular diplomas automaticamente.",
@@ -24114,7 +24114,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_21",
   "area": "Legislação",
-  "text": "Uma entidade pública precisa contratar pessoal para cargo efetivo, sem hipótese excepcional aplicável. Qual regra constitucional geral orienta a investidura?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Uma entidade pública precisa contratar pessoal para cargo efetivo, sem hipótese excepcional aplicável. Qual regra constitucional geral orienta a investidura?",
   "options": [
    "Sorteio entre servidores.",
    "Indicação por familiar.",
@@ -24128,7 +24128,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_22",
   "area": "Legislação",
-  "text": "Um servidor efetivo aprovado em concurso completou apenas dois anos de exercício. Pelo art. 41, qual prazo geral ainda precisa completar para estabilidade?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Um servidor efetivo aprovado em concurso completou dois anos de exercício. Pelo art. 41, qual é o prazo total de efetivo exercício exigido para adquirir estabilidade, observada a avaliação especial de desempenho?",
   "options": [
    "Um ano total.",
    "Três anos de efetivo exercício, observada avaliação especial.",
@@ -24142,7 +24142,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_23",
   "area": "Legislação",
-  "text": "Na Lei 8.112, pode haver posse mediante procuração específica?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Na Lei 8.112, pode haver posse mediante procuração específica?",
   "options": [
    "Não, é sempre pessoal.",
    "Apenas após o exercício.",
@@ -24156,7 +24156,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_24",
   "area": "Legislação",
-  "text": "Qual conduta é dever do servidor segundo o art. 116 da Lei 8.112?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Qual conduta é dever do servidor segundo o art. 116 da Lei 8.112?",
   "options": [
    "Guardar sigilo sobre assunto da repartição.",
    "Utilizar recursos públicos para interesse particular.",
@@ -24170,7 +24170,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_25",
   "area": "Legislação",
-  "text": "A autoridade administrativa decide de modo contrário a parecer oficial sem explicar a divergência. Qual dever da Lei 9.784 é especialmente relevante?",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). A autoridade administrativa decide de modo contrário a parecer oficial sem explicar a divergência. Qual dever da Lei 9.784 é especialmente relevante?",
   "options": [
    "Dispensa de fundamentação.",
    "Revogação de todo parecer automaticamente.",
@@ -24184,7 +24184,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_26",
   "area": "Legislação",
-  "text": "Pela Lei 9.784, a edição de atos de caráter normativo pode ser delegada?",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). Pela Lei 9.784, a edição de atos de caráter normativo pode ser delegada?",
   "options": [
    "Sim, apenas a um particular.",
    "Sim, se o ato for curto.",
@@ -24198,7 +24198,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_27",
   "area": "Legislação",
-  "text": "No marco de inovação, o NIT está ligado principalmente a:",
+  "text": "Referência: Decreto nº 9.283, de 7 de fevereiro de 2018 (Marco Legal de Ciência, Tecnologia e Inovação). No marco de inovação, o NIT está ligado principalmente a:",
   "options": [
    "Emissão de cartão-resposta.",
    "Seleção de fontes tipográficas.",
@@ -24212,7 +24212,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_28",
   "area": "Legislação",
-  "text": "Qual conselho da UFMS delibera sobre normas de gestão de pessoas e recursos conforme o Regimento Geral estudado?",
+  "text": "Referência: Resolução nº 137-COUN/UFMS, de 29 de outubro de 2021 (Regimento Geral da UFMS). Qual conselho da UFMS delibera sobre normas de gestão de pessoas e recursos conforme o Regimento Geral estudado?",
   "options": [
    "Banca de concurso.",
    "Somente Cograd.",
@@ -24226,7 +24226,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_29",
   "area": "Legislação",
-  "text": "O Estatuto e o Regimento Geral têm qual relação?",
+  "text": "Referência: Resolução nº 93-COUN/UFMS, de 28 de maio de 2021 (Estatuto da UFMS); Resolução nº 137-COUN/UFMS, de 29 de outubro de 2021 (Regimento Geral da UFMS). O Estatuto e o Regimento Geral têm qual relação?",
   "options": [
    "São documentos de comunicação sem valor normativo.",
    "O Regimento revoga automaticamente toda legislação federal.",
@@ -24240,7 +24240,7 @@ window.UFMS_SIM510_W7=[
  {
   "id": "w7sim510_30",
   "area": "Legislação",
-  "text": "Qual situação é incompatível com o Código de Conduta Ética da UFMS?",
+  "text": "Referência: Resolução nº 496-COUN/UFMS, de 1º de abril de 2026 (Código de Conduta Ética dos Servidores da Fundação Universidade Federal de Mato Grosso do Sul). Qual situação é incompatível com o Código de Conduta Ética da UFMS?",
   "options": [
    "Orientar usuário de forma imparcial.",
    "Respeitar competência institucional.",
@@ -24958,7 +24958,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_21",
   "area": "Legislação",
-  "text": "A Constituição prevê prazo de validade do concurso público de até:",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). A Constituição prevê prazo de validade do concurso público de até:",
   "options": [
    "Dez anos renováveis ilimitadamente.",
    "Dois anos, prorrogável uma vez por igual período.",
@@ -24972,7 +24972,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_22",
   "area": "Legislação",
-  "text": "Qual princípio do art. 37 exige atuação sem favorecimento pessoal indevido?",
+  "text": "Referência: Constituição da República Federativa do Brasil de 1988 (Administração Pública, arts. 37 a 41). Qual princípio do art. 37 exige atuação sem favorecimento pessoal indevido?",
   "options": [
    "Publicidade comercial.",
    "Autotutela privada.",
@@ -24986,7 +24986,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_23",
   "area": "Legislação",
-  "text": "Na Lei 8.112, qual forma de provimento corresponde à investidura em cargo compatível com limitação física ou mental verificada em inspeção médica?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Na Lei 8.112, qual forma de provimento corresponde à investidura em cargo compatível com limitação física ou mental verificada em inspeção médica?",
   "options": [
    "Promoção automática.",
    "Demissão.",
@@ -25000,7 +25000,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_24",
   "area": "Legislação",
-  "text": "Qual hipótese é causa de vacância, conforme a Lei 8.112?",
+  "text": "Referência: Lei nº 8.112, de 11 de dezembro de 1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais). Qual hipótese é causa de vacância, conforme a Lei 8.112?",
   "options": [
    "Férias anuais.",
    "Participação em reunião.",
@@ -25014,7 +25014,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_25",
   "area": "Legislação",
-  "text": "Conforme a Lei 9.784, qual prazo geral para interpor recurso administrativo, salvo disposição legal específica?",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). Conforme a Lei 9.784, qual prazo geral para interpor recurso administrativo, salvo disposição legal específica?",
   "options": [
    "Um ano.",
    "Dois dias.",
@@ -25028,7 +25028,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_26",
   "area": "Legislação",
-  "text": "Segundo a Lei 9.784, a decisão de recursos administrativos pode ser objeto de delegação?",
+  "text": "Referência: Lei nº 9.784, de 29 de janeiro de 1999 (Processo Administrativo no âmbito da Administração Pública Federal). Segundo a Lei 9.784, a decisão de recursos administrativos pode ser objeto de delegação?",
   "options": [
    "Somente quando houver empate.",
    "Sim, para qualquer usuário.",
@@ -25042,7 +25042,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_27",
   "area": "Legislação",
-  "text": "Um acordo de parceria para PD&I tem como finalidade principal:",
+  "text": "Referência: Decreto nº 9.283, de 7 de fevereiro de 2018 (Marco Legal de Ciência, Tecnologia e Inovação). Um acordo de parceria para PD&I tem como finalidade principal:",
   "options": [
    "Substituir matrícula por estágio.",
    "Cooperação em atividades de pesquisa, desenvolvimento e inovação.",
@@ -25056,7 +25056,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_28",
   "area": "Legislação",
-  "text": "Qual órgão da UFMS trata da regulamentação das atividades de graduação, segundo o Regimento Geral estudado?",
+  "text": "Referência: Resolução nº 137-COUN/UFMS, de 29 de outubro de 2021 (Regimento Geral da UFMS). Qual órgão da UFMS trata da regulamentação das atividades de graduação, segundo o Regimento Geral estudado?",
   "options": [
    "Copp exclusivamente.",
    "Comissão de fotografia.",
@@ -25070,7 +25070,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_29",
   "area": "Legislação",
-  "text": "Qual norma detalha funcionamento e competências dos órgãos da UFMS em complemento ao Estatuto?",
+  "text": "Referência: Resolução nº 137-COUN/UFMS, de 29 de outubro de 2021 (Regimento Geral da UFMS). Qual norma detalha funcionamento e competências dos órgãos da UFMS em complemento ao Estatuto?",
   "options": [
    "Manual de identidade visual.",
    "Lei de Direitos Autorais, exclusivamente.",
@@ -25084,7 +25084,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_30",
   "area": "Legislação",
-  "text": "A retificação 168/2026 corrigiu a referência do Código de Conduta Ética para qual resolução?",
+  "text": "Referência: Resolução nº 496-COUN/UFMS, de 1º de abril de 2026 (Código de Conduta Ética dos Servidores da Fundação Universidade Federal de Mato Grosso do Sul). A retificação 168/2026 corrigiu a referência do Código de Conduta Ética para qual resolução?",
   "options": [
    "426-COUN/UFMS de 2026.",
    "496-COUN/UFMS de 2026.",
@@ -25238,7 +25238,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_41",
   "area": "Específicos 324",
-  "text": "Segundo a LDB, qual modalidade integra a educação superior e é aberta a candidatos que atendam aos requisitos estabelecidos pelas instituições?",
+  "text": "Referência: Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). Segundo a LDB, qual modalidade integra a educação superior e é aberta a candidatos que atendam aos requisitos estabelecidos pelas instituições?",
   "options": [
    "Educação infantil exclusivamente.",
    "Alfabetização inicial obrigatoriamente.",
@@ -25252,7 +25252,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_42",
   "area": "Específicos 324",
-  "text": "Segundo a LDB, qual é uma finalidade da educação superior?",
+  "text": "Referência: Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). Segundo a LDB, qual é uma finalidade da educação superior?",
   "options": [
    "Restringir toda atividade à certificação.",
    "Impedir a formação continuada.",
@@ -25266,7 +25266,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_43",
   "area": "Específicos 324",
-  "text": "No regulamento da graduação, qual documento organiza concepção, currículo e requisitos acadêmicos de um curso?",
+  "text": "Referência: Resolução nº 430-COGRAD/UFMS, de 16 de dezembro de 2021 (Regulamento dos Cursos de Graduação da UFMS). No regulamento da graduação, qual documento organiza concepção, currículo e requisitos acadêmicos de um curso?",
   "options": [
    "Plano de sinalização visual.",
    "Ficha de estoque.",
@@ -25280,7 +25280,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_44",
   "area": "Específicos 324",
-  "text": "Qual situação exige distinguir aproveitamento de estudos de integralização curricular?",
+  "text": "Referência: Resolução nº 430-COGRAD/UFMS, de 16 de dezembro de 2021 (Regulamento dos Cursos de Graduação da UFMS). Qual situação exige distinguir aproveitamento de estudos de integralização curricular?",
   "options": [
    "O estudante teve componentes dispensados, mas ainda não cumpriu todas as exigências do PPC.",
    "O patrimônio recebeu mobiliário.",
@@ -25294,7 +25294,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_45",
   "area": "Específicos 324",
-  "text": "A convocação prevista na IN 88, sem conclusão das etapas de matrícula, produz qual efeito geral?",
+  "text": "Referência: Instrução Normativa nº 88-PROGRAD/UFMS, de 27 de janeiro de 2025 (Normas e procedimentos para matrícula de ingressantes na graduação). A convocação prevista na IN 88, sem conclusão das etapas de matrícula, produz qual efeito geral?",
   "options": [
    "Direito a qualquer curso escolhido.",
    "Dispensa de requisitos de reserva de vagas.",
@@ -25308,7 +25308,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_46",
   "area": "Específicos 324",
-  "text": "Em uma matrícula de ingresso, a unidade identifica divergência documental sanável. Qual encaminhamento geral é apropriado?",
+  "text": "Referência: Instrução Normativa nº 88-PROGRAD/UFMS, de 27 de janeiro de 2025 (Normas e procedimentos para matrícula de ingressantes na graduação). Em uma matrícula de ingresso, a unidade identifica divergência documental sanável. Qual encaminhamento geral é apropriado?",
   "options": [
    "Confirmar independentemente da divergência.",
    "Publicar os dados pessoais em rede social.",
@@ -25322,7 +25322,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_47",
   "area": "Específicos 324",
-  "text": "No regulamento stricto sensu, qual estrutura reúne cursos de mestrado e/ou doutorado sob gestão institucional de pós-graduação?",
+  "text": "Referência: Resolução nº 1.035-COPP/UFMS, de 23 de junho de 2025 (Regulamento dos Cursos de Pós-Graduação Stricto Sensu da UFMS). No regulamento stricto sensu, qual estrutura reúne cursos de mestrado e/ou doutorado sob gestão institucional de pós-graduação?",
   "options": [
    "PPC de graduação, necessariamente.",
    "Almoxarifado.",
@@ -25336,7 +25336,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_48",
   "area": "Específicos 324",
-  "text": "Um pós-graduando obtém conceito B e frequência de 80%, atendidos os demais requisitos. Qual avaliação quanto aos critérios gerais de crédito?",
+  "text": "Referência: Resolução nº 1.035-COPP/UFMS, de 23 de junho de 2025 (Regulamento dos Cursos de Pós-Graduação Stricto Sensu da UFMS). Um pós-graduando obtém conceito B e frequência de 80%, atendidos os demais requisitos. Qual avaliação quanto aos critérios gerais de crédito?",
   "options": [
    "Não satisfaz, pois B significa reprovação.",
    "A frequência não pode ser considerada.",
@@ -25350,7 +25350,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_49",
   "area": "Específicos 324",
-  "text": "No stricto sensu, qual etapa avalia o desenvolvimento do trabalho antes da defesa final, conforme regulamento do programa?",
+  "text": "Referência: Resolução nº 1.035-COPP/UFMS, de 23 de junho de 2025 (Regulamento dos Cursos de Pós-Graduação Stricto Sensu da UFMS). No stricto sensu, qual etapa avalia o desenvolvimento do trabalho antes da defesa final, conforme regulamento do programa?",
   "options": [
    "Tombamento patrimonial.",
    "Inventário de estoque.",
@@ -25364,7 +25364,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_50",
   "area": "Específicos 324",
-  "text": "Na elaboração de ato oficial, qual princípio de redação evita duplo entendimento de uma obrigação?",
+  "text": "Referência: Manual de Atos Oficiais da UFMS. Na elaboração de ato oficial, qual princípio de redação evita duplo entendimento de uma obrigação?",
   "options": [
    "Omissão do objeto.",
    "Linguagem figurada obrigatória.",
@@ -25378,7 +25378,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_51",
   "area": "Específicos 324",
-  "text": "Uma portaria disciplinar estudantil deve observar qual requisito básico da Res. 497?",
+  "text": "Referência: Resolução nº 497-COUN/UFMS, de 1º de abril de 2026 (Regulamento de Conduta Estudantil da UFMS). Uma portaria disciplinar estudantil deve observar qual requisito básico da Res. 497?",
   "options": [
    "Dispensa permanente de contraditório.",
    "Decisão exclusivamente de colega sem competência.",
@@ -25392,7 +25392,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_52",
   "area": "Específicos 324",
-  "text": "Qual das sanções previstas para infração estudantil leve na Res. 497 corresponde à classificação geral da norma?",
+  "text": "Referência: Resolução nº 497-COUN/UFMS, de 1º de abril de 2026 (Regulamento de Conduta Estudantil da UFMS). Qual das sanções previstas para infração estudantil leve na Res. 497 corresponde à classificação geral da norma?",
   "options": [
    "Demissão de cargo público.",
    "Desligamento automático em todos os casos.",
@@ -25434,7 +25434,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_55",
   "area": "Específicos 324",
-  "text": "Na Lei 13.460, a Carta de Serviços ao Usuário tem entre seus objetivos informar:",
+  "text": "Referência: Lei nº 13.460, de 26 de junho de 2017 (Participação, proteção e defesa dos direitos do usuário dos serviços públicos). Na Lei 13.460, a Carta de Serviços ao Usuário tem entre seus objetivos informar:",
   "options": [
    "Serviços prestados, formas de acesso e compromissos de atendimento.",
    "Dados sigilosos de todos os usuários.",
@@ -25448,7 +25448,7 @@ window.UFMS_SIM324_W7=[
  {
   "id": "w7sim324_56",
   "area": "Específicos 324",
-  "text": "Conforme a Lei 13.460, qual prazo geral para encaminhar decisão administrativa final ao usuário sobre manifestação, ressalvada prorrogação justificada?",
+  "text": "Referência: Lei nº 13.460, de 26 de junho de 2017 (Participação, proteção e defesa dos direitos do usuário dos serviços públicos). Conforme a Lei 13.460, qual prazo geral para encaminhar decisão administrativa final ao usuário sobre manifestação, ressalvada prorrogação justificada?",
   "options": [
    "Cinco dias sem prorrogação.",
    "Dois anos.",
