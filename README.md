@@ -1,3 +1,21 @@
+# Estudos UFMS — R8.1 · questões contextualizadas
+
+Atualização sobre o pacote R7 RC5 publicado no GitHub. O armazenamento local `ufms_study_v1`, os IDs de módulos, seções, tópicos e perguntas e os arquivos de conteúdo foram preservados.
+
+## Instalação
+1. No app atual, exporte um backup JSON em Configurações.
+2. Extraia este ZIP e substitua os arquivos no mesmo repositório e na mesma pasta do GitHub Pages; inclua `.nojekyll`. Não apague os dados do navegador.
+3. Faça o commit, aguarde a publicação do GitHub Pages, abra Configurações > verificar atualização, feche todas as janelas do app e reabra. Confira a versão `2026.12.02-r81-logica-contextual`.
+4. Se houver problema, mantenha o backup e a versão anterior.
+
+## Mudanças
+- Aulas de 24 a 27/11 mantidas; 30/11 e 01/12 arquivados, com conteúdos redistribuídos.
+- Dois blocos de 60 min por turno, mais 30 min de recuperação, e pausas de 15 min. Noite 45+10+35.
+- Recortes por seções e, quando possível, por tópicos; biblioteca completa intacta.
+- Fixação breve de 3 questões por seção; não há bloqueio por nota no cronograma novo. Revisão noturna de até 15 questões, com 02/12 retomando 27/11. Revisão semanal curta de até 30 questões.
+- Os simulados originais ficam disponíveis; o dia 09/01 mantém as duas provas simuladas.
+- As aulas complementares opcionais servem de recuperação; o cronograma não certifica cobertura legal integral nem duração real de todas as leituras.
+
 # Estudos UFMS — R7 RC5
 Candidata a versão definitiva · 2026.11.30-r7-rc5
 
@@ -31,3 +49,8 @@ Em Configurações, abra Diagnóstico de instalação. Verifique o estado do wor
 
 ## Aceitação automatizada
 Pacote conferido: 29 arquivos, 21 JavaScript e 26 hashes. Layout: 45 verificações em Chromium, sem falhas detectadas. Testes em aparelho físico e instalação real do PWA continuam pendentes. Use o pacote de publicação RC5, sem modificar os recursos verificados.
+
+## R8.1 — Raciocínio lógico
+- 308 novas questões autorais (34 seções), com cinco alternativas, dica e resolução. As questões antigas não foram apagadas; a seleção prioriza aproximadamente duas contextualizadas para cada três na fixação e nas novas rodadas específicas de lógica.
+- Banco integrado à fixação, treino rápido, estudo guiado, revisão noturna e simulados. Tentativas existentes usam a versão original; novas provas de 60 questões utilizam perguntas contextualizadas de lógica.
+- Referências de formato: FAPEC/UFMS 2022 (https://www.qconcursos.com/questoes-de-concursos/provas/fapec-2022-ufms-assistente-em-administracao/questoes?discipline_ids%5B%5D=4). Questões novas são autorais, não são reprodução de prova oficial.

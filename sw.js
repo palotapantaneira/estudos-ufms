@@ -1,11 +1,11 @@
-// R7 RC5: cache de release verificado; sem ativação forçada.
+// R8: cache de release verificado; sem ativação forçada.
 const PREFIX='ufms-pwa-scoped:'+self.registration.scope+':';
-const CACHE=PREFIX+'20261130-rc5';
+const CACHE=PREFIX+'20261202-r81-logica-contextual';
 const HASHES={
-  "index.html": "f79e7f73ab84383d5d36cb0c6261505aef77eaa7f1adb4fd4a3bd8aeab8a890c",
+  "index.html": "6b1ea611cc0498dc1fbcf798a426df3f00aa9c2fe6cd021b7dcb9436644b803f",
   "styles.css": "cb47696db5167906d7365e0d85433e4b5a14e3af440d8bad816c7c8b327021f0",
-  "app.js": "eeb8f999f714dde6b7eaa707c4536dc6826b903d13586ba2bd68d57efa4bcccf",
-  "schedule.js": "9f6a03fb8d2241f795ca8acd7e227fee3a4d5a2828072a081db900b2348bb8d7",
+  "app.js": "ca088959c2fd9f464f9ca53b8786828d61c0d2a3a6d928aaab0934c446ba7267",
+  "schedule.js": "541abf2e4b211f2f178411e32f6d4a87153eaaa4f743be994242653de9abfbbf",
   "lessons.js": "a80ecb48b4ed34d2e83f956587f98baa28aec25d48db2679e06728a692e86c77",
   "lessons_extra.js": "cf296cf840b0d2da61325d744a67ff2f50fa08245207d8cb33358d3592eca1fe",
   "game_questions.js": "5b93eb20ad257d6b4078d1fe7c7c94e5005bfb05db09ec4c86883367e3ead462",
@@ -27,7 +27,8 @@ const HASHES={
   "manifest.webmanifest": "75bbadfd4a1391e054de701f462b4a7e1d25eb8d97a2e156f9ad363553c5ac29",
   "icon.svg": "d711e1af06421624488e6049ed9e25b5e86544b7f6f42d6cf9b9e7db1dccb5e6",
   "icon-192.png": "ad69abb39c80de39de003a45045220298ca4169b0829c128b41b857e47805bd4",
-  "icon-512.png": "d200e9d41881e94f75f4548b74fe9592117d0b1e6d0151f831c74281e0bb847c"
+  "icon-512.png": "d200e9d41881e94f75f4548b74fe9592117d0b1e6d0151f831c74281e0bb847c",
+  "r81_logic.js": "449a804e66947d26a38bebbaf2be3a6f7db09dcaf4502804ca822fb262808308"
 };
 const root=self.registration.scope;
 const url=f=>new URL(f,root).href;
